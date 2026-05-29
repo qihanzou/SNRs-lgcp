@@ -14,12 +14,11 @@ The workflow includes:
 4. Constructing spatial point pattern objects using `spatstat`.
 5. Separating confirmed and unconfirmed SNR candidates.
 6. Fitting an inhomogeneous Geyer saturation point process model to the confirmed SNRs.
-7. Predicting the Papangelou conditional intensity at unconfirmed candidate locations.
+7. Predicting the conditional intensity at unconfirmed candidate locations.
 
 ## Model
 
 The fitted model is an inhomogeneous Geyer saturation Gibbs point process model of the form
 
 ```r
-ppm(data_confirm ~ 1 + dist_field_im,
-    interaction = Geyer(r = 0.2, sat = 5))
+ppm(data_confirm ~ 1 + dist_field_im, interaction = Geyer(r = 0.2, sat = 5))
