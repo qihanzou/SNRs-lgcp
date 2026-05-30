@@ -1,4 +1,5 @@
 # Spatial Point Process Analysis of Supernova Remnant Candidates
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20457936.svg)](https://doi.org/10.5281/zenodo.20457936)
 
 This repository contains R code for analysing supernova remnant (SNR) candidates using spatial point process methods in `spatstat`.
 
